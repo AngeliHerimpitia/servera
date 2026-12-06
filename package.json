@@ -1,10 +1,10 @@
 {
-  "name": "servera",
+  "name": "servera-mg",
   "version": "1.0.0",
   "description": "A lightweight Node.js development server with Live Reload and LAN sharing.",
   "main": "server.js",
   "bin": {
-    "servera": "./cli.js"
+    "servera": "cli.js"
   },
   "type": "commonjs",
   "scripts": {
@@ -12,14 +12,35 @@
   },
   "keywords": [
     "servera",
+    "node",
     "nodejs",
+    "development",
     "development-server",
-    "live-reload",
     "static-server",
-    "lan"
+    "live-reload",
+    "websocket",
+    "lan",
+    "local-server"
   ],
   "author": "Angeli Herimpitia",
   "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AngeliHerimpitia/servera.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AngeliHerimpitia/servera/issues"
+  },
+  "homepage": "https://github.com/AngeliHerimpitia/servera#readme",
+  "files": [
+    "cli.js",
+    "server.js",
+    "README.md",
+    "LICENSE"
+  ],
   "dependencies": {
     "chokidar": "^6.0.0",
     "ws": "^8.23.1"

@@ -24,28 +24,38 @@ It provides a local HTTP server, automatic browser reloading when source files c
 
 ## Installation
 
-Clone the repository:
+Install SERVERA globally using npm:
 
 ```bash
-git clone https://github.com/AngeliHerimpitia/servera.git
+npm install -g servera-mg
 ```
 
-Navigate to the project directory:
+Once installed, the `servera` command will be available in your terminal.
+
+## NPM Package
+
+SERVERA is available on npm:
+
+[https://www.npmjs.com/package/servera-mg](https://www.npmjs.com/package/servera-mg)
+
+## Quick Start
+
+Navigate to your project directory:
 
 ```bash
-cd servera
+cd my-project
 ```
 
-Install dependencies:
+Start SERVERA:
 
 ```bash
-npm install
+servera go .
 ```
 
-Link SERVERA globally for local development:
+Your development server will be available at:
 
-```bash
-npm link
+```text
+http://localhost:3000
 ```
 
 ## Usage
@@ -80,7 +90,7 @@ Combine LAN access with a custom port:
 servera go . --port 4000 --host
 ```
 
-Display help:
+Display available commands:
 
 ```bash
 servera --help
@@ -102,10 +112,10 @@ servera stop --port 4000
 
 SERVERA uses:
 
-- Node.js HTTP module to serve static files.
-- Chokidar to monitor file changes.
-- WebSocket to communicate with connected browsers.
-- Node.js OS module to discover local network IP addresses.
+- **Node.js HTTP module** to serve static files.
+- **Chokidar** to monitor file changes.
+- **WebSocket** to communicate with connected browsers.
+- **Node.js OS module** to discover local network IP addresses.
 
 When a watched file changes, SERVERA sends a message through WebSocket to connected browsers, triggering an automatic page reload.
 
