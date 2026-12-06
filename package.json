@@ -1,0 +1,27 @@
+{
+  "name": "servera",
+  "version": "1.0.0",
+  "description": "A lightweight Node.js development server with Live Reload and LAN sharing.",
+  "main": "server.js",
+  "bin": {
+    "servera": "./cli.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node cli.js --help"
+  },
+  "keywords": [
+    "servera",
+    "nodejs",
+    "development-server",
+    "live-reload",
+    "static-server",
+    "lan"
+  ],
+  "author": "Angeli Herimpitia",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^6.0.0",
+    "ws": "^8.23.1"
+  }
+}
